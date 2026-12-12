@@ -51,20 +51,20 @@
   <!-- Top-Left Identity & Title -->
   <rect x="36" y="20" width="548" height="24" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1" stroke-opacity="0.7"/>
   <circle cx="51" cy="32" r="4" fill="#10B981"/>
-  <text x="63" y="36" fill="#6EE7B7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">AI GOVERNANCE • PHARMA &amp; BIOMED GxP • AIOPS &amp; FINOPS ARCHITECTURE</text>
+  <text x="63" y="36" fill="#6EE7B7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">AI GOVERNANCE • LLM GATEWAYS • GPU INFERENCE • QUANTUM EXPERIMENTS</text>
 
   <text x="36" y="77" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.4">AI Governance Lab</text>
-  <text x="338" y="75" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">|  Enterprise Reference Ecosystem</text>
+  <text x="392" y="75" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">|  Personal Engineering Portfolio</text>
 
-  <text x="36" y="105" fill="#CBD5E1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Zero-Trust Application Governance Middleware, Regulated Life Sciences (FDA 21 CFR Part 11 / HIPAA) &amp; Sovereign GPU Platforms</text>
+  <text x="36" y="105" fill="#CBD5E1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Open-source projects: LLM governance middleware, self-hosted AI platforms, GPU inference &amp; governed quantum agents</text>
 
   <!-- Top-Right Architect Badge Card -->
   <rect x="876" y="18" width="368" height="90" rx="12" fill="#0B1324" stroke="#334155" stroke-width="1.2"/>
   <rect x="876" y="18" width="5" height="90" rx="2.5" fill="#0EA5E9"/>
   <text x="896" y="43" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Marian Ropota</text>
-  <rect x="1020" y="29" width="208" height="19" rx="9.5" fill="#0C2D48" stroke="#0EA5E9" stroke-width="0.8"/>
-  <text x="1124" y="42" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">PRINCIPAL AI/ML ARCHITECT</text>
-  <text x="896" y="66" fill="#34D399" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Focus: AI Governance • Pharma/BioMed • AIOps</text>
+  <rect x="1150" y="29" width="78" height="19" rx="9.5" fill="#0C2D48" stroke="#0EA5E9" stroke-width="0.8"/>
+  <text x="1189" y="42" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">AUTHOR</text>
+  <text x="896" y="66" fill="#34D399" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Topics: AI Governance • LLMOps • GPU • Quantum</text>
   <text x="896" y="88" fill="#94A3B8" font-family="Consolas, Menlo, monospace" font-size="11">FastAPI • React 18 • LiteLLM • K3s/OpenShift • NIM</text>
 
   <!-- STAGE 1: REGULATED & ENTERPRISE WORKLOADS -->
@@ -97,13 +97,13 @@
   <!-- STAGE 2: AI OPERATIONS PORTAL — CENTERPIECE -->
   <rect x="336" y="138" width="348" height="354" rx="14" fill="url(#coreGrad)" stroke="#10B981" stroke-width="2"/>
   <rect x="336" y="138" width="348" height="42" rx="14" fill="#063229"/>
-  <text x="352" y="163" fill="#6EE7B7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="0.6">2. AI OPERATIONS PORTAL (CORE)</text>
-  <rect x="576" y="148" width="96" height="20" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="0.9"/>
-  <text x="624" y="162" text-anchor="middle" fill="#A7F3D0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">OPEN-CORE + ENT</text>
+  <text x="352" y="163" fill="#6EE7B7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="0.6">2. AI OPERATIONS PORTAL</text>
+  <rect x="592" y="148" width="80" height="20" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="0.9"/>
+  <text x="632" y="162" text-anchor="middle" fill="#A7F3D0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">OPEN-CORE</text>
 
   <rect x="352" y="192" width="316" height="64" rx="8" fill="#07151F" stroke="#0F766E" stroke-width="1.1"/>
   <text x="366" y="213" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Zero-Trust Privacy &amp; PHI/PII Token Vault</text>
-  <text x="366" y="232" fill="#5EEAD4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">HIPAA / GDPR / PCI Scrubbing • HMAC-SHA256 Markers</text>
+  <text x="366" y="232" fill="#5EEAD4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">PII / PHI / Secrets Masking • HMAC-SHA256 Markers</text>
   <text x="366" y="248" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Bidirectional In-Perimeter Payload Re-Hydration</text>
 
   <rect x="352" y="266" width="316" height="64" rx="8" fill="#07151F" stroke="#0F766E" stroke-width="1.1"/>
@@ -118,8 +118,8 @@
 
   <rect x="352" y="414" width="316" height="64" rx="8" fill="#07151F" stroke="#0F766E" stroke-width="1.1"/>
   <text x="366" y="435" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">AEGIS Copilot &amp; Hot-Swap Plugin Loader</text>
-  <text x="366" y="454" fill="#5EEAD4" font-family="Consolas, Menlo, monospace" font-size="10.5">ai-operations-portal + enterprise plugins</text>
-  <text x="366" y="470" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Executive &amp; CISO/SME Modes • Cloud Run / K3s / OpenShift</text>
+  <text x="366" y="454" fill="#5EEAD4" font-family="Consolas, Menlo, monospace" font-size="10.5">ai-operations-portal (plugin interfaces)</text>
+  <text x="366" y="470" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5">Plain &amp; Expert Modes • Cloud Run / K3s / OpenShift</text>
 
   <line x1="684" y1="236" x2="722" y2="236" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
   <line x1="684" y1="332" x2="722" y2="332" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
@@ -134,7 +134,7 @@
   <text x="752" y="215" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">NVIDIA NIM &amp; TensorRT-LLM</text>
   <text x="752" y="235" fill="#C4B5FD" font-family="Consolas, Menlo, monospace" font-size="10.5">nvidia-nim-enterprise-patterns</text>
   <text x="752" y="253" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Spot L4/H100 MIGs • &lt;25s Warm Cache</text>
-  <text x="752" y="269" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Triton Server • 60–70% GPU FinOps</text>
+  <text x="752" y="269" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Triton Server • Spot GPU VMs</text>
 
   <rect x="740" y="290" width="222" height="84" rx="9" fill="#091222" stroke="#3B276C" stroke-width="1"/>
   <text x="752" y="311" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Quantum Simulation Backends</text>
@@ -159,7 +159,7 @@
 
   <rect x="1030" y="194" width="200" height="84" rx="9" fill="#091222" stroke="#6B4411" stroke-width="1"/>
   <text x="1042" y="215" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">SHA-256 Audit Ledger</text>
-  <text x="1042" y="235" fill="#FCD34D" font-family="Consolas, Menlo, monospace" font-size="10.5">FDA 21 CFR Part 11 Ready</text>
+  <text x="1042" y="235" fill="#FCD34D" font-family="Consolas, Menlo, monospace" font-size="10.5">Modeled on 21 CFR Part 11</text>
   <text x="1042" y="253" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">HMAC Hash-Chained SQLite</text>
   <text x="1042" y="269" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">HITL Medical E-Signatures</text>
 
@@ -177,7 +177,7 @@
 
   <!-- BOTTOM REGULATORY & COMPLIANCE BAR -->
   <rect x="36" y="508" width="1208" height="48" rx="12" fill="#0B1324" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="56" y="537" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">FRAMEWORKS ENFORCED IN CODE:</text>
+  <text x="56" y="537" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">CONTROLS MODELED ON:</text>
 
   <rect x="280" y="519" width="146" height="26" rx="6" fill="#062E24" stroke="#10B981" stroke-width="0.9"/>
   <text x="353" y="536" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, Menlo, monospace" font-size="10.5" font-weight="700">FDA 21 CFR Part 11</text>
@@ -198,5 +198,5 @@
   <text x="1012" y="536" text-anchor="middle" fill="#FDE68A" font-family="Consolas, Menlo, monospace" font-size="10.5" font-weight="700">NIST AI RMF 1.0</text>
 
   <rect x="1084" y="519" width="144" height="26" rx="6" fill="#3B2508" stroke="#F59E0B" stroke-width="0.9"/>
-  <text x="1156" y="536" text-anchor="middle" fill="#FDE68A" font-family="Consolas, Menlo, monospace" font-size="10.5" font-weight="700">GDPR &amp; SOC2 Ready</text>
+  <text x="1156" y="536" text-anchor="middle" fill="#FDE68A" font-family="Consolas, Menlo, monospace" font-size="10.5" font-weight="700">GDPR</text>
 </svg>
